@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "id": "frosted-lake",
+  "name": "Frosted Lake",
+  "variants": {
+    "light": {
+      "colors": {
+        "background": "#F0F7FA",
+        "text": "#172D3B",
+        "muted": "#465F6D",
+        "heading": "#155474",
+        "link": "#005F69",
+        "marker": "#5E4C83",
+        "codeBackground": "#E2EFF5",
+        "keyword": "#8B2859",
+        "string": "#1F6044",
+        "number": "#71418A"
+      },
+      "shell": {
+        "window": "#DCECF2",
+        "panel": "#EAF4F7",
+        "card": "#F5FAFC",
+        "border": "#A9C1CD",
+        "accent": "#13697B"
+      }
+    },
+    "dark": {
+      "colors": {
+        "background": "#12242C",
+        "text": "#E5F4F7",
+        "muted": "#A6C5CC",
+        "heading": "#A2DDF3",
+        "link": "#9BDDDC",
+        "marker": "#C4BAE8",
+        "codeBackground": "#20343E",
+        "keyword": "#F5ACD0",
+        "string": "#B0DCC4",
+        "number": "#EED298"
+      },
+      "shell": {
+        "window": "#102029",
+        "panel": "#192B35",
+        "card": "#223942",
+        "border": "#44616B",
+        "accent": "#78BBCD"
+      }
+    }
+  }
+}

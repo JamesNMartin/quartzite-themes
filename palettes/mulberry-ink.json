@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "id": "mulberry-ink",
+  "name": "Mulberry Ink",
+  "variants": {
+    "light": {
+      "colors": {
+        "background": "#FCF1F8",
+        "text": "#382738",
+        "muted": "#6A536B",
+        "heading": "#883A69",
+        "link": "#335C8B",
+        "marker": "#77517D",
+        "codeBackground": "#F1E3EF",
+        "keyword": "#963A59",
+        "string": "#366337",
+        "number": "#76512C"
+      },
+      "shell": {
+        "window": "#EEDCEB",
+        "panel": "#F5E8F3",
+        "card": "#FCF4FA",
+        "border": "#C6A8C2",
+        "accent": "#A2487F"
+      }
+    },
+    "dark": {
+      "colors": {
+        "background": "#291D2C",
+        "text": "#F6EAF5",
+        "muted": "#CAB4C8",
+        "heading": "#FFB9D9",
+        "link": "#BBD4FF",
+        "marker": "#E0B7DF",
+        "codeBackground": "#3A2A3D",
+        "keyword": "#FFC1A8",
+        "string": "#BDE3B3",
+        "number": "#F2D285"
+      },
+      "shell": {
+        "window": "#211627",
+        "panel": "#2F2236",
+        "card": "#3C2B42",
+        "border": "#674C6B",
+        "accent": "#DF8DBA"
+      }
+    }
+  }
+}

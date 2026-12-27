@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "id": "indigo-hour",
+  "name": "Indigo Hour",
+  "variants": {
+    "light": {
+      "colors": {
+        "background": "#F7F2FF",
+        "text": "#2F2648",
+        "muted": "#5C5278",
+        "heading": "#523D90",
+        "link": "#245B83",
+        "marker": "#684C91",
+        "codeBackground": "#EDE4F6",
+        "keyword": "#8E356D",
+        "string": "#32613B",
+        "number": "#785220"
+      },
+      "shell": {
+        "window": "#ECE3F9",
+        "panel": "#F2EBFC",
+        "card": "#FAF6FE",
+        "border": "#BDB1D3",
+        "accent": "#6746AB"
+      }
+    },
+    "dark": {
+      "colors": {
+        "background": "#1D1936",
+        "text": "#F0EBFF",
+        "muted": "#BEB2DC",
+        "heading": "#9FDCFF",
+        "link": "#A8CCFF",
+        "marker": "#CEB6FF",
+        "codeBackground": "#2B2446",
+        "keyword": "#FFACE7",
+        "string": "#B8E7C4",
+        "number": "#FFE0A1"
+      },
+      "shell": {
+        "window": "#17142C",
+        "panel": "#241F3E",
+        "card": "#31284B",
+        "border": "#564873",
+        "accent": "#AA92E5"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "id": "olive-press",
+  "name": "Olive Press",
+  "variants": {
+    "light": {
+      "colors": {
+        "background": "#F1F3E8",
+        "text": "#282E1E",
+        "muted": "#525D43",
+        "heading": "#415B25",
+        "link": "#1B5D50",
+        "marker": "#634966",
+        "codeBackground": "#E5E9D5",
+        "keyword": "#852E53",
+        "string": "#36592F",
+        "number": "#6D482D"
+      },
+      "shell": {
+        "window": "#E4E7D7",
+        "panel": "#ECEFDF",
+        "card": "#F6F7ED",
+        "border": "#ADB69A",
+        "accent": "#51682C"
+      }
+    },
+    "dark": {
+      "colors": {
+        "background": "#1F271B",
+        "text": "#EEF2E3",
+        "muted": "#B7C3AA",
+        "heading": "#C3DD9B",
+        "link": "#9FDBC5",
+        "marker": "#D4B8D9",
+        "codeBackground": "#2C3826",
+        "keyword": "#F4B0C9",
+        "string": "#C4E0A6",
+        "number": "#F2CA9C"
+      },
+      "shell": {
+        "window": "#1A2117",
+        "panel": "#262F22",
+        "card": "#323D2A",
+        "border": "#52624A",
+        "accent": "#A5BB72"
+      }
+    }
+  }
+}

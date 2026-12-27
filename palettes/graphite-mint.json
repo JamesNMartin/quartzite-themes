@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "id": "graphite-mint",
+  "name": "Graphite Mint",
+  "variants": {
+    "light": {
+      "colors": {
+        "background": "#F2F7F4",
+        "text": "#25332F",
+        "muted": "#4E655F",
+        "heading": "#246354",
+        "link": "#176258",
+        "marker": "#56627A",
+        "codeBackground": "#E2EEE8",
+        "keyword": "#8E3C51",
+        "string": "#42672E",
+        "number": "#765320"
+      },
+      "shell": {
+        "window": "#E1EBE6",
+        "panel": "#EAF2ED",
+        "card": "#F6FAF7",
+        "border": "#A9C1B6",
+        "accent": "#147263"
+      }
+    },
+    "dark": {
+      "colors": {
+        "background": "#1A1D1C",
+        "text": "#E8F2EE",
+        "muted": "#AABAB4",
+        "heading": "#ABE6D0",
+        "link": "#89DCC0",
+        "marker": "#B1BDCF",
+        "codeBackground": "#272E2B",
+        "keyword": "#FFB5A4",
+        "string": "#BEE39C",
+        "number": "#F1D09A"
+      },
+      "shell": {
+        "window": "#151A18",
+        "panel": "#212A26",
+        "card": "#2A3430",
+        "border": "#485D54",
+        "accent": "#72C7AA"
+      }
+    }
+  }
+}
