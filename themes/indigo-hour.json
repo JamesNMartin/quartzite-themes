@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "indigo-hour",
+  "name": "Indigo Hour",
+  "colors": {
+    "background": "#1D1936",
+    "text": "#F0EBFF",
+    "muted": "#BEB2DC",
+    "heading": "#9FDCFF",
+    "link": "#A8CCFF",
+    "marker": "#CEB6FF",
+    "codeBackground": "#2B2446",
+    "keyword": "#FFACE7",
+    "string": "#B8E7C4",
+    "number": "#FFE0A1"
+  }
+}

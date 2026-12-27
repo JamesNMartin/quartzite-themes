@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "mulberry-ink",
+  "name": "Mulberry Ink",
+  "colors": {
+    "background": "#291D2C",
+    "text": "#F6EAF5",
+    "muted": "#CAB4C8",
+    "heading": "#FFB9D9",
+    "link": "#BBD4FF",
+    "marker": "#E0B7DF",
+    "codeBackground": "#3A2A3D",
+    "keyword": "#FFC1A8",
+    "string": "#BDE3B3",
+    "number": "#F2D285"
+  }
+}

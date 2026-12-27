@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "marigold-paper",
+  "name": "Marigold Paper",
+  "colors": {
+    "background": "#FFF3D9",
+    "text": "#382919",
+    "muted": "#6D5839",
+    "heading": "#82470B",
+    "link": "#165D58",
+    "marker": "#77512B",
+    "codeBackground": "#F5E5C4",
+    "keyword": "#862E53",
+    "string": "#3F5A2B",
+    "number": "#6F3E74"
+  }
+}

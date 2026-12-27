@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "olive-press",
+  "name": "Olive Press",
+  "colors": {
+    "background": "#F1F3E8",
+    "text": "#282E1E",
+    "muted": "#525D43",
+    "heading": "#415B25",
+    "link": "#1B5D50",
+    "marker": "#634966",
+    "codeBackground": "#E5E9D5",
+    "keyword": "#852E53",
+    "string": "#36592F",
+    "number": "#6D482D"
+  }
+}

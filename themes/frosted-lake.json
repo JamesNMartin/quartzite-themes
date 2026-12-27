@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "frosted-lake",
+  "name": "Frosted Lake",
+  "colors": {
+    "background": "#F0F7FA",
+    "text": "#172D3B",
+    "muted": "#465F6D",
+    "heading": "#155474",
+    "link": "#005F69",
+    "marker": "#5E4C83",
+    "codeBackground": "#E2EFF5",
+    "keyword": "#8B2859",
+    "string": "#1F6044",
+    "number": "#71418A"
+  }
+}

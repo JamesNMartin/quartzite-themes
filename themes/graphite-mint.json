@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "graphite-mint",
+  "name": "Graphite Mint",
+  "colors": {
+    "background": "#1A1D1C",
+    "text": "#E8F2EE",
+    "muted": "#AABAB4",
+    "heading": "#ABE6D0",
+    "link": "#89DCC0",
+    "marker": "#B1BDCF",
+    "codeBackground": "#272E2B",
+    "keyword": "#FFB5A4",
+    "string": "#BEE39C",
+    "number": "#F1D09A"
+  }
+}

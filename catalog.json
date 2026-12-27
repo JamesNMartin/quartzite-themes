@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "frosted-lake",
+      "name": "Frosted Lake",
+      "author": "Quartzite",
+      "description": "A pale blue palette with cool ink and berry syntax.",
+      "sha256": "942e3c6ad06d48a75955de56d665d5aed1bc702ce2248e8f61bf076086893b3c"
+    },
+    {
+      "id": "graphite-mint",
+      "name": "Graphite Mint",
+      "author": "Quartzite",
+      "description": "Charcoal surfaces with mint links and warm code accents.",
+      "sha256": "1a428a930ae6695467d4f75e69a07ad75e6bdb21230a4594217deb0ee409962a"
+    },
+    {
+      "id": "indigo-hour",
+      "name": "Indigo Hour",
+      "author": "Quartzite",
+      "description": "A deep indigo editor with sky blue headings and lilac code.",
+      "sha256": "6e089e7e53a0d1b4f189a99ff72e13315fc811debec1d0d1bf20c7af51715b2c"
+    },
+    {
+      "id": "marigold-paper",
+      "name": "Marigold Paper",
+      "author": "Quartzite",
+      "description": "Warm cream paper with amber headings and olive strings.",
+      "sha256": "177311b598822b18aa6fe6d1c54632c4ce3c476c8c4095eb8ce2f17f328982a6"
+    },
+    {
+      "id": "mulberry-ink",
+      "name": "Mulberry Ink",
+      "author": "Quartzite",
+      "description": "Dark plum with rose headings, blue links, and honey syntax.",
+      "sha256": "f6267c75de14a9174503cbda4c2247aff41c16a6b118111faf8cd0751a4f9569"
+    },
+    {
+      "id": "olive-press",
+      "name": "Olive Press",
+      "author": "Quartzite",
+      "description": "A muted olive and stone palette with plum punctuation.",
+      "sha256": "45c427bd1bbccc07b292c65932f527a536a238a04c2ee1a025a4493c40387595"
+    }
+  ]
+}
